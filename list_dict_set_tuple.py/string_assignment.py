@@ -1,5 +1,5 @@
 # s = " tHe SkY iS bLuE "
-# s = s.capitalize()
+# s = s.strip().title()
 # print(s)
 
 
@@ -38,4 +38,11 @@ str_to_list = []
 for i in n:
     str_to_list.append(i)
 print(str_to_list)
+
+ww = "hello"
+for i in ww:
+    rr =ww[::-1]
+print(rr)
+
+
 
