@@ -11,15 +11,6 @@ email_list = ["vish@gmail.com","saini@gmail.com", "rahul@@gmail.com"]
 valid_email = []
 invalid_email = []
 
-# for i in email_list:
-#     print(i)
-#     for j in i:
-#         if j == ' ' or j.count('@') > 1 or j.count('.') >1:
-#             invalid_email.append(i)
-#             print('invalid email')
-        # else:
-            # valid_email.append(i)
-# print(valid_email)
 # for email in email_list:
 #     if "." in email.split('@')[1] and email.count("@") == 1 and " " not in email:
 #         valid_email.append(email)
@@ -46,18 +37,6 @@ invalid_email = []
 # - Contains number
 # - Contains special character
 # Return 'Strong' or 'Weak'.
-
-
-passwords = "12345@Gmailcom"
-
-
-for password in passwords:
-        if len(password) >= 8 and password.isupper() and password.islower():
-            print('strong passoword')
-        # else:
-            #  print('weak password')
-    
-
 
 
 # passwords = "15@Gcom"
@@ -89,7 +68,7 @@ for password in passwords:
 # else:
 #       print('weak')
 
-# passwords = ["12345@Gmailcom", "1111gmailcom"]
+passwords = ["12345@Gmailcom", "1111gmailcom"]
 
 # for password in passwords:
 #     has_upper = any(char.isupper() for char in password)
@@ -267,21 +246,22 @@ records = ( ('Laptop', 50000, 'Electronics'),
 ('Shoes', 2000, 'Fashion'),
 ('Mobile', 30000, 'Electronics'))
 
-# electronic_item = []
-# for tuple in records:
-#     for item in tuple:
-#         if item == "Electronics":
-#             electronic_item.append(tuple[:2])
+electronic_item = []
+for tuple in records:
+    for item in tuple:
+        if item == "Electronics":
+            electronic_item.append(tuple[:2])
 
-# print(electronic_item)
+print(electronic_item)
+print(electronic_item[0])
 
-# most_expensive = electronic_item[0]
+most_expensive = electronic_item[0]
 
-# for item in electronic_item:
-#     if item[1] > most_expensive[1]:
-#         most_expensive = item
+for item in electronic_item:
+    if item[1] > most_expensive[1]:
+        most_expensive = item
 
-# print(most_expensive)
+print(most_expensive)
 
 # Common Users Between Platforms:
 # Instagram: {'rahul', 'amit', 'priya'}
@@ -379,9 +359,9 @@ employees = [
     {'name': 'Neha', 'dept': 'HR', 'salary': 45000}
 ]
 
-for employee in employees:
-    if employee['dept'] == 'Tech':
-         employee['salary'] += employee['salary'] * 10/100
+# for employee in employees:
+#     if employee['dept'] == 'Tech':
+#          employee['salary'] += employee['salary'] * 10/100
 
-print(employees)
+# print(employees)
                 

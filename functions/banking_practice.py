@@ -8,7 +8,6 @@ def deposit():
         return 0
     else:
         return amount
-        # return show_balance()
 
 def withdraw():
     amount = float(input('Enter withdrawal amount: '))
@@ -38,8 +37,8 @@ while is_running:
         show_balance()
     elif choice == '2':
         balance +=  deposit()
+        show_balance()
     elif choice == '3':
-        # amount_to_remove = withdraw()
         balance -= withdraw()
         show_balance()
     elif choice == '4':
